@@ -1,15 +1,15 @@
 Package: vibeserver
-Version: 12.0.0~beta102-1
+Version: 12.0.0~beta103-1
 Architecture: armhf
 Maintainer: https://github.com/Stuey3D/VibeSDR/issues
-Installed-Size: 159239
+Installed-Size: 160348
 Depends: adduser, curl, gzip, libc6 (>= 2.35)
 Recommends: vibeserver-mapdata-detail, libcodec2-1.2 | libcodec2-1.1 | libcodec2-1.0
-Filename: pool/beta/v/vibeserver/vibeserver_12.0.0~beta102-1_armhf.deb
-Size: 75777804
-MD5sum: 4cca4df2b3f7bc96583ea1d9a775a1ff
-SHA1: e4d392fab016bac38cdeab83bbc1bcae397b27e1
-SHA256: 60380825b2cac136e7143e18c11e6a2abdc53e9994de253ffc264738f4b9cec7
+Filename: pool/beta/v/vibeserver/vibeserver_12.0.0~beta103-1_armhf.deb
+Size: 76316580
+MD5sum: 343ae920af090ce747e080e7b4d20ebc
+SHA1: b831f29ff1b9cd4ce10b6454ff427fa0229af540
+SHA256: b6d8638021d5a73f972923d11ff379abdc49c62c6a6733509600a88803fc85b3
 Section: hamradio
 Priority: optional
 Homepage: https://vibesdr.net
