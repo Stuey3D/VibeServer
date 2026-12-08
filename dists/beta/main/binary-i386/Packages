@@ -1,15 +1,15 @@
 Package: vibeserver
-Version: 12.0.0~beta103-1
+Version: 12.0.0~beta103r2-1
 Architecture: i386
 Maintainer: https://github.com/Stuey3D/VibeSDR/issues
-Installed-Size: 125315
+Installed-Size: 125327
 Depends: adduser, curl, gzip, libc6 (>= 2.35)
 Recommends: vibeserver-mapdata-detail, libcodec2-1.2 | libcodec2-1.1 | libcodec2-1.0
-Filename: pool/beta/v/vibeserver/vibeserver_12.0.0~beta103-1_i386.deb
-Size: 62069334
-MD5sum: b847451fe69551043c371c158b7b5d36
-SHA1: 7c6c7dcd8ac5f216e2bd3260a351dfc726295b28
-SHA256: 2c80610332912b6fe143580955c1b005a021b509c83aae6e30c6ab9fa12c0b00
+Filename: pool/beta/v/vibeserver/vibeserver_12.0.0~beta103r2-1_i386.deb
+Size: 62071196
+MD5sum: 1ec326727c3a6388d5b997cc74d17a83
+SHA1: 21a734af92ebe49a506d27cad105678c837a1651
+SHA256: 149aabc738cd45df19da710cd7d1e454de3610181708c144ac9b7061c283c27e
 Section: hamradio
 Priority: optional
 Homepage: https://vibesdr.net
